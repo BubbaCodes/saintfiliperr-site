@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Privacy policy for the TikTok Discord bot.">
+    <title>TikTok Discord Bot Privacy Policy - Saint Filiperr</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 2rem;
+        background: #fff8fc;
+        color: #382334;
+        font: 1rem/1.6 system-ui, sans-serif;
+      }
+      main {
+        max-width: 46rem;
+        margin: 2rem auto;
+        padding: 2rem;
+        background: #fff;
+        border: 1px solid #f3dbe8;
+        border-radius: 1rem;
+      }
+      h1, h2 { color: #9c2868; line-height: 1.25; }
+      a { color: #8c205b; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>TikTok Discord Bot Privacy Policy</h1>
+      <p>Last updated: December 9, 2026</p>
+
+      <h2>What the bot does</h2>
+      <p>This self-hosted bot lets a creator authorize TikTok access so the person running the bot can share links to that creator's new public videos in a configured Discord channel. The bot requests TikTok's basic user information and video list permissions. It is not affiliated with or endorsed by TikTok or Discord.</p>
+
+      <h2>Information used and stored</h2>
+      <p>The bot uses the authorized account's TikTok identifier, access and refresh tokens, and public video IDs and share URLs to check for videos. It uses a Discord bot token and channel ID to post links. People with access to the configured Discord channel can see the posted links.</p>
+      <p>On the host computer, the bot stores the TikTok app key, account identifier, and refresh token in a file protected using the Windows user account. It also stores the Discord channel ID, a hash identifying the source, and seen video IDs to avoid reposts. Access tokens and fetched video links are held in memory while the bot runs. Client secrets and the Discord bot token are supplied through the host's environment; the bot does not write them to its state files.</p>
+
+      <h2>Authorization and third parties</h2>
+      <p>During authorization, TikTok redirects the creator to a page hosted on GitHub Pages with a short-lived authorization code and state in the URL. The creator copies that URL to the bot's console. The page itself does not use analytics or scripts, but the URL may be present in browser history or hosting and network logs. Keep it private.</p>
+      <p>The bot communicates with TikTok and Discord to perform its functions. Those services and the website host process information under their own policies. The person hosting the bot controls their installation and may have access to its data.</p>
+
+      <h2>Retention and removal</h2>
+      <p>The local authorization and state files remain until the host removes them. To disconnect, the creator can revoke the app's access through TikTok's account settings. The host can stop the bot and delete <code>tiktok-auth.dat</code> and <code>tiktok-feed-state.json</code> from its working directory. Deleting the state resets duplicate tracking. Previously posted Discord messages must be deleted separately by someone with permission to do so.</p>
+
+      <h2>Security and contact</h2>
+      <p>The host should restrict access to the computer, bot files, and credentials. Windows protection does not prevent other programs running under the same Windows account or an administrator from accessing the stored token.</p>
+      <p>This policy may be updated as the bot changes. The date above shows the latest revision. For questions, contact <a href="https://www.tiktok.com/@saint.lala.ffxiv">Saint Filiperr on TikTok</a>.</p>
+    </main>
+  </body>
+</html>
