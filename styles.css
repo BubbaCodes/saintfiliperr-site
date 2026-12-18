@@ -903,6 +903,13 @@ h1 {
   line-height: 1.8;
 }
 
+.community-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
 .community-button {
   border: 0;
   border-radius: 999px;
