@@ -934,6 +934,7 @@ h1 {
 
 .community-carousel {
   overflow: hidden;
+  width: 100%;
   aspect-ratio: 16 / 7;
   min-height: 260px;
   max-height: 560px;
@@ -1202,6 +1203,13 @@ h1 {
 
   .community-carousel .carousel-indicators {
     margin-bottom: 10px;
+  }
+
+  .community-carousel .carousel-indicators [data-bs-target] {
+    width: 8px;
+    height: 8px;
+    margin-right: 3px;
+    margin-left: 3px;
   }
 
   .community-carousel .carousel-control-prev-icon,
