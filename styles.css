@@ -8,7 +8,7 @@
   --ink: #30243a;
   --muted: #716779;
   --cream: #fff9fc;
-  --heart-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='84' viewBox='0 0 96 84'%3E%3Cpath d='M18 31c-7-5-11-9-11-15 0-5 3-8 7-8 3 0 5 2 7 5 2-3 4-5 7-5 4 0 7 3 7 8 0 6-4 10-17 15Z' fill='%23e88db8' fill-opacity='.08'/%3E%3Cpath d='M73 69c-5-4-8-7-8-11 0-4 2-6 5-6 2 0 4 2 5 4 2-2 3-4 5-4 3 0 5 2 5 6 0 4-3 7-12 11Z' fill='%23e88db8' fill-opacity='.06'/%3E%3C/svg%3E");
+  --heart-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='84' viewBox='0 0 96 84'%3E%3Cpath d='M18 31c-7-5-11-9-11-15 0-5 3-8 7-8 3 0 5 2 7 5 2-3 4-5 7-5 4 0 7 3 7 8 0 6-4 10-17 15Z' fill='%23e88db8' fill-opacity='.12'/%3E%3Cpath d='M73 69c-5-4-8-7-8-11 0-4 2-6 5-6 2 0 4 2 5 4 2-2 3-4 5-4 3 0 5 2 5 6 0 4-3 7-12 11Z' fill='%23e88db8' fill-opacity='.09'/%3E%3C/svg%3E");
   --font-body: "DM Sans", sans-serif;
   --font-heading: "Playfair Display", Georgia, serif;
 }
@@ -29,6 +29,8 @@ body {
   min-height: 78px;
   background-color: rgba(255, 249, 252, 0.94);
   background-image: var(--heart-pattern);
+  background-size: 192px 168px;
+  animation: heart-pattern-drift 24s linear infinite;
   border-bottom: 1px solid rgba(69, 45, 70, 0.08);
   backdrop-filter: blur(14px);
 }
@@ -130,6 +132,8 @@ body {
     var(--heart-pattern),
     radial-gradient(ellipse at 78% 48%, rgba(205, 250, 244, 0.52), transparent 38%),
     linear-gradient(115deg, #fff8fc 0%, #fff8fc 49%, #f0fffd 100%);
+  background-size: 192px 168px, auto, auto;
+  animation: layered-heart-pattern-drift 24s linear infinite;
 }
 
 .friends-hero {
@@ -138,6 +142,8 @@ body {
     var(--heart-pattern),
     radial-gradient(ellipse at 82% 18%, rgba(205, 250, 244, 0.52), transparent 36%),
     linear-gradient(115deg, #fff8fc 0%, #fff8fc 49%, #f0fffd 100%);
+  background-size: 192px 168px, auto, auto;
+  animation: layered-heart-pattern-drift 24s linear infinite;
 }
 
 .friends-card {
@@ -509,6 +515,8 @@ h1 {
   border-bottom: 1px solid #f1e8ef;
   background-color: #fff;
   background-image: var(--heart-pattern);
+  background-size: 192px 168px;
+  animation: heart-pattern-drift 24s linear infinite;
 }
 
 .intro-inner {
@@ -541,6 +549,8 @@ h1 {
 
 .content-section:not(.content-tint) {
   background-image: var(--heart-pattern);
+  background-size: 192px 168px;
+  animation: heart-pattern-drift 24s linear infinite;
 }
 
 .content-section h2,
@@ -664,6 +674,8 @@ h1 {
 .content-tint {
   background-color: #f4fbfa;
   background-image: var(--heart-pattern);
+  background-size: 192px 168px;
+  animation: heart-pattern-drift 24s linear infinite;
 }
 
 .content-visual {
@@ -898,6 +910,8 @@ h1 {
     var(--heart-pattern),
     radial-gradient(circle at 12% 110%, rgba(255, 255, 255, 0.24), transparent 34%),
     linear-gradient(112deg, #e879b1 0%, #dd70ad 48%, #40bcb7 100%);
+  background-size: 192px 168px, auto, auto;
+  animation: layered-heart-pattern-drift 24s linear infinite;
   color: #fff;
   text-align: center;
 }
@@ -1049,6 +1063,8 @@ h1 {
   border-top: 1px solid #f0e5ed;
   background-color: #fff;
   background-image: var(--heart-pattern);
+  background-size: 192px 168px;
+  animation: heart-pattern-drift 24s linear infinite;
 }
 
 .footer-inner {
@@ -1253,5 +1269,17 @@ h1 {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes heart-pattern-drift {
+  to {
+    background-position: 0 168px;
+  }
+}
+
+@keyframes layered-heart-pattern-drift {
+  to {
+    background-position: 0 168px, 0 0, 0 0;
   }
 }
