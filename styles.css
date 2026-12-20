@@ -74,7 +74,8 @@ body {
 }
 
 .btn-tiktok,
-.btn-discord {
+.btn-discord,
+.btn-youtube {
   border: 0;
   border-radius: 999px;
   padding: 0.78rem 1.35rem;
@@ -93,6 +94,11 @@ body {
   box-shadow: 0 8px 22px rgba(88, 101, 242, 0.19);
 }
 
+.btn-youtube {
+  background: #ff0033;
+  box-shadow: 0 8px 22px rgba(255, 0, 51, 0.19);
+}
+
 .btn-tiktok:hover,
 .btn-tiktok:focus {
   color: #fff;
@@ -106,6 +112,14 @@ body {
   color: #fff;
   background: #404ecb;
   box-shadow: 0 10px 24px rgba(88, 101, 242, 0.27);
+  transform: translateY(-2px);
+}
+
+.btn-youtube:hover,
+.btn-youtube:focus {
+  color: #fff;
+  background: #cc0029;
+  box-shadow: 0 10px 24px rgba(255, 0, 51, 0.27);
   transform: translateY(-2px);
 }
 
@@ -1092,6 +1106,12 @@ h1 {
   font-size: 0.82rem;
 }
 
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
 .footer-legal {
   margin-top: 17px;
 }
@@ -1105,7 +1125,7 @@ h1 {
   text-align: center;
 }
 
-@media (max-width: 1199.98px) {
+@media (max-width: 1399.98px) {
   .site-nav {
     min-height: 70px;
   }
