@@ -177,7 +177,7 @@
         const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
         const carousel = bootstrap.Carousel.getOrCreateInstance(carouselElement, {
           interval: 6000,
-          pause: "hover",
+          pause: false,
           ride: false
         });
         let isPlaying = !motionPreference.matches;
