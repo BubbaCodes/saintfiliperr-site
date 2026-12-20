@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /tiktok-callback.html
+
+Sitemap: https://saintfiliperr.com/sitemap.xml
