@@ -73,6 +73,18 @@ body {
   color: var(--pink-deep);
 }
 
+.site-nav .dropdown-item:hover,
+.site-nav .dropdown-item:focus {
+  color: #8d255a;
+  background-color: var(--pink-soft);
+}
+
+.site-nav .dropdown-item.active,
+.site-nav .dropdown-item:active {
+  color: #fff;
+  background-color: #a52e68;
+}
+
 .btn-tiktok,
 .btn-discord,
 .btn-youtube,
