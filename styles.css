@@ -88,7 +88,8 @@ body {
 .btn-tiktok,
 .btn-discord,
 .btn-youtube,
-.btn-twitch {
+.btn-twitch,
+.btn-instagram {
   border: 0;
   border-radius: 999px;
   padding: 0.78rem 1.35rem;
@@ -115,6 +116,11 @@ body {
 .btn-twitch {
   background: #6441a5;
   box-shadow: 0 8px 22px rgba(100, 65, 165, 0.19);
+}
+
+.btn-instagram {
+  background: linear-gradient(115deg, #f09433, #dc2743 55%, #bc1888);
+  box-shadow: 0 8px 22px rgba(220, 39, 67, 0.19);
 }
 
 .btn-tiktok:hover,
@@ -146,6 +152,14 @@ body {
   color: #fff;
   background: #503486;
   box-shadow: 0 10px 24px rgba(100, 65, 165, 0.27);
+  transform: translateY(-2px);
+}
+
+.btn-instagram:hover,
+.btn-instagram:focus {
+  color: #fff;
+  background: linear-gradient(115deg, #d9771c, #c21f3c 55%, #a91479);
+  box-shadow: 0 10px 24px rgba(220, 39, 67, 0.27);
   transform: translateY(-2px);
 }
 
@@ -290,7 +304,8 @@ body {
 }
 
 .friend-profile-youtube-link,
-.friend-profile-twitch-link {
+.friend-profile-twitch-link,
+.friend-profile-instagram-link {
   margin: 10px 0 0 8px;
 }
 
